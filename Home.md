@@ -1,3 +1,7 @@
+This mod is about configurable harvest levels for tools and blocks.
+
+See https://minecraft.curseforge.com/projects/tool-progression for downloads and updates.
+
 # Getting started
 
 When you start using this mod, you may want to read something about the basics first [here](https://github.com/tyra314/ToolProgression/wiki/Concepts).
