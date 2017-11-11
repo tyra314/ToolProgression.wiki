@@ -1,6 +1,6 @@
 # Getting started
 
-When you start using this mod, you may want to read something about the basics first [here](https://github.com/tyra314/ToolProgression/wiki/Concepts)
+When you start using this mod, you may want to read something about the basics first [here](https://github.com/tyra314/ToolProgression/wiki/Concepts).
 
 # TL;DR
 
