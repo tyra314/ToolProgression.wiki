@@ -1,1 +1,1 @@
-[[Configuration files]] [[Block overwrite]]
+[[Configuration files]] | [[Block overwrite]]
