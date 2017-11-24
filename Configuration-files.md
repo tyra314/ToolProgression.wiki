@@ -11,7 +11,7 @@ This file contains the list of all mining levels. The format is as follows: `LEV
 
 * LEVEL - It is a number used in other config files to refere to that level. Level numbers should be starting at zero, be in increasing order and without gaps.
 * NAME - This is just a simple name for the mining level. You can be as boring or as creative as you like, just don't include a `:` in the name.
-* FORMAT - The last bit is the optional format string. You can use any [minecraft string codes](https://minecraft.gamepedia.com/Formatting_codes) here. For convenience, `%s` will be replaced with the given name of the level.
+* FORMAT - The last bit is the optional format string. You can use any [minecraft string codes](https://minecraft.gamepedia.com/Formatting_codes) here. For convenience, `%s` will be replaced with the name given to the level.
 
 > Note:
 >
