@@ -13,7 +13,7 @@ When you start using this mod, you may want to read something about the basics f
 How do I ...
 
 * [change the harvest levels and their names?](https://github.com/tyra314/ToolProgression/wiki/Configuration-files#mining_level_namescfg)
-* [change the harvest level of a tool?](example.com)
-* [change the harvest level of a block?](example.com)
+* [[change the harvest level of a tool?|Tool overwrite]]
+* [[change the harvest level of a block?|Block overwrite]]
  
 
