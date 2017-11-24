@@ -4,7 +4,7 @@ This page describes a few basic concepts.
 
 In order to determine if a player can break a block in minecraft, the harvestability system is used.
 Each tool has one or more _tool classes_ and every block can require a tool class. For example, stone blocks require a `pickaxe`.
-Some blocks don't require the usage of a tool with the correct _tool class_, but using one allows faster breaking. For example wood logs can be harvest without a tool, but a lot faster with axes. Such a tool is called _effective _on the block. 
+Some blocks don't require the usage of a tool with the correct _tool class_, but using one allows faster breaking. For example wood logs can be harvest without a tool, but a lot faster with axes. Such a tool is called _effective_ on the block. 
 
 Blocks and tools have a number, representing their respective _harvest level_. This level is always bound to a specific _tool class_. A block can have zero or one _tool classes_. In the case it doesn't have a tool class, the harvest level is -1. That means, the block can be broken by hands. A tool can have several different _tool classes_ with independent harvest levels. For example, the well known paxel is a _pickaxe_, an _axe_, and a _shovel_ in one tool.
 
