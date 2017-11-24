@@ -3,3 +3,5 @@
 [[Concepts]]
 
 [[Configuration files]]
+
+[[Commands]]
