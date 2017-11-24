@@ -63,4 +63,5 @@ S:"minecraft:wheat:*"=hoe=3
 
 ### Notes
 
-* Even though you can add an overwrite for all blocks to be broken by hands in principle, there are blocks, which are practically not breakable because of the break speed.
+* Even though you can add an overwrite for all blocks to be broken by hands in principle, there are blocks, which are practically not breakable because of the break speed. For example, Obsidian
+* Bedrock is hardcoded to not be breakable at all.
