@@ -3,7 +3,7 @@ ToolProgression has a bunch of config files in the `config/tool_progression` fol
 # general.cfg
 
 The main config file for the mod, still not the one you're probably looking for.
-In this file are gernic options and options for mod compatibility.
+In this file are generic options and options for mod compatibility.
 
 # mining_level_names.cfg
 
