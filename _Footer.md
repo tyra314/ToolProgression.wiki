@@ -1,1 +1,1 @@
-[[Configuration files]] | [[Block overwrite]] | [[Material overwrite]]
+[[Configuration files]] | [[Block overwrite]] | [[Material overwrite]] | [[Tool overwrite]]
