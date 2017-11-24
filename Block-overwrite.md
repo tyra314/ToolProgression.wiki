@@ -1,6 +1,6 @@
 Blocks only have one possible tool class and a corresponding harvest level. These can be overwritten in the block_overwrites.cfg configuration file.
 
-# Wildcard and metadata selector
+### Wildcard and metadata selector
 
 You can apply overwrites to all block states of one block using the wildcard `*` selector. The following will apply FOO to all different wool blocks.
 ``` 
@@ -20,7 +20,7 @@ S:"minecraft:wool:*"=FOO
 S:"minecraft:wool:9"=BAR
 ```
 
-# Tool class and harvest level
+### Tool class and harvest level
 
 There are three default tool classes in Minecraft, these are `pickaxe`, `axe`, and `shovel`. However, you're not limited only use these classes. You can invent new classes as you like.
 
@@ -60,3 +60,7 @@ You could also add a new tool class for hoes and make blocks only breakable by a
 # Wheat can only be harvested with a diamond hoe. Finally, this thing has got a purpose in the game.
 S:"minecraft:wheat:*"=hoe=3
 ```
+
+### Notes
+
+* Even though you can add an overwrite for all blocks to be broken by hands in principle, there are blocks, which are practically not breakable because of the break speed.
