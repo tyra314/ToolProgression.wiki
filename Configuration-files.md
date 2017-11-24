@@ -33,4 +33,4 @@ You've been warned.
 
 # Overwrites
 
-See [[block overwrites]], [[material overwrites]] and [[tool overwrites]].
+See [[block overwrites|Block overwrite]], [[material overwrites]] and [[tool overwrites]].
