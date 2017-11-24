@@ -2,11 +2,11 @@ This page describes a few basic concepts.
 
 ## Harvestability
 
-In order to determine if a player can break a block in minecraft, the harvestability system is used.
+In order to determine if a player can break a block in Minecraft, the harvestability system is used.
 Each tool has one or more _tool classes_ and every block can require a tool class. For example, stone blocks require a `pickaxe`.
-Some blocks don't require the usage of a tool with the correct _tool class_, but using one allows faster breaking. For example wood logs can be harvest without a tool, but a lot faster with axes. Such a tool is called _effective_ on the block. 
+Some blocks don't require the usage of a tool with the correct _tool class_, but using one allows faster breaking. For example, wood logs can be harvest without a tool, but a lot faster with axes. Such a tool is called _effective_ on the block. 
 
-Blocks and tools have a number, representing their respective _harvest level_. This level is always bound to a specific _tool class_. A block can have zero or one _tool classes_. In the case it doesn't have a tool class, the harvest level is -1. That means, the block can be broken by hands. A tool can have several different _tool classes_ with independent harvest levels. For example, the well known paxel is a _pickaxe_, an _axe_, and a _shovel_ in one tool.
+Blocks and tools have a number, representing their respective _harvest level_. This level is always bound to a specific _tool class_. A block can have zero or one _tool classes_. In the case it doesn't have a tool class, the harvest level is -1. That means the block can be broken by hands. A tool can have several different _tool classes_ with independent harvest levels. For example, the well-known paxel is a _pickaxe_, an _axe_, and a _shovel_ in one tool.
 
 ## Block.Material
 
@@ -14,7 +14,7 @@ Each block has a material. While it has no influence on the tool class or the ha
 
 ## Tool.Material
 
-Unlike their block pendant, tool materials act like a fallback for the harvest level. Tools do not have to specify their harvest level themselves, instead the check falls back to the level given by the material. In this case, the harvest level of the tool itself is specified in the tool as -1, but the materials level is returned.
+Unlike their block pendant, tool materials act as a fallback for the harvest level. Tools do not have to specify their harvest level themselves, instead, the check falls back to the level given by the material. In this case, the harvest level of the tool itself is specified in the tool as -1, but the materials level is returned.
 
 ## TiC Materials
 
