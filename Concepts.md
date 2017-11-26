@@ -28,4 +28,5 @@ Blocks have another important value, their hardness. This determines their resis
 * grass = 0.6
 * stone = 1.5
 * logs = 2.0
+* coal and iron ore = 3.0
 * obsidian = 50
