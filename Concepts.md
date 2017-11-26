@@ -19,3 +19,13 @@ Unlike their block pendant, tool materials act as a fallback for the harvest lev
 ## TiC Materials
 
 In TinkersConstruct harvest levels are completely done with Materials. Also, harvest levels are stored in the specific item as NBT data. Therefore, the harvest levels of existing TiC tools cannot be changed.
+
+## Block hardness
+
+Blocks have another important value, their hardness. This determines their resistance to being broken by any means. The resistance will manifest differently for the action to break them - explosions need to be stronger or closer to break the block and tools need longer against blocks. The higher the value, the higher the resistance. For comparison, the hardness of several blocks:
+* sand = 0.5
+* dirt = 0.5
+* grass = 0.6
+* stone = 1.5
+* logs = 2.0
+* obsidian = 50
