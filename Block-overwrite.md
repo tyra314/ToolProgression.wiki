@@ -61,7 +61,19 @@ You could also add a new tool class for hoes and make blocks only breakable by a
 S:"minecraft:wheat:*"=hoe=3
 ```
 
+### Hardness
+
+You can change the hardness of a block with appending the `@` symbol followed by a number representing the new hardness value of the block.
+
+```
+# This makes obsidian harvestable as fast as iron ore
+S:"minecraft:obsidian:*"=pickaxe=3@3
+```
+
+**ATTENTION**: See Notes!
+
 ### Notes
 
-* Even though you can add an overwrite for all blocks to be broken by hands in principle, there are blocks, which are practically not breakable because of the break speed. For example, Obsidian
+* Even though you can add an overwrite for all blocks to be broken by hands in principle, there are blocks, which are practically not breakable because of the break speed. For example, Obsidian. You also need to change the hardness of those blocks.
 * Bedrock is hardcoded to not be breakable at all.
+* While reading the hardness of blocks could give a different value for each different meta value, Minecraft only allows to change the hardness for all meta values. Make sure to keep hardness values consistent! If you have different hardness overwrites for different meta values, the result is to complex for me to give you any predictions, which value would be set. You've been warned.
