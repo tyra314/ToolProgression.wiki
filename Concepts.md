@@ -14,15 +14,19 @@ Each block has a material. While it has no influence on the tool class or the ha
 
 ## Tool.Material
 
-Unlike their block pendant, tool materials act as a fallback for the harvest level. Tools do not have to specify their harvest level themselves, instead, the check falls back to the level given by the material. In this case, the harvest level of the tool itself is specified in the tool as -1, but the materials level is returned.
+Unlike their block pendant, tool materials act as a fallback for the harvest level. Tools do not have to specify their harvest level themselves, instead, the check falls back to the level given by the material. In this case, the harvest level of the tool itself is specified in the tool as -1, but the materials level is returned. The material also defines the number of uses, the efficiency, the attack damage, and the enchantability.
 
 ## TiC Materials
 
 In TinkersConstruct harvest levels are completely done with Materials. Also, harvest levels are stored in the specific item as NBT data. Therefore, the harvest levels of existing TiC tools cannot be changed.
 
-## Block hardness
+## Tool effectiveness and block hardness
 
-Blocks have another important value, their hardness. This determines their resistance to being broken by any means. The resistance will manifest differently for the action to break them - explosions need to be stronger or closer to break the block and tools need longer against blocks. The higher the value, the higher the resistance. For comparison, the hardness of several blocks:
+The concepts above are used to determine, whether a block can be harvested or not. The tool effectiveness and the block hardness are two opposing settings applied to tools and blocks, respectively.
+
+The tool effectiveness is defined in the tool material and gives a tool an intrinsic speed bonus breaking blocks, they are effective against. The efficiency and the list of blocks a tool is effective against are hardcoded for vanilla Minecraft items and can barely be changed. Therefore, ToolProgression doesn't expose a setting for those. This means, for instance, even if you change the effective tool of a block from _pickaxe_ to _axe_, an _axe_ will never be as fast as a pickaxe. Keep this limitation in mind.
+
+The block hardness determines their endurance against being broken. Tools will take longer to break blocks the harder they are. Block hardness also has some minor influence on the blast resistance of a block. For comparison, the hardness of several blocks:
 * sand = 0.5
 * dirt = 0.5
 * grass = 0.6
