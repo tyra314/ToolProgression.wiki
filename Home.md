@@ -14,6 +14,7 @@ How do I ...
 
 * [change the harvest levels and their names?](https://github.com/tyra314/ToolProgression/wiki/Configuration-files#mining_level_namescfg)
 * [[change the harvest level of a tool?|Tool overwrite]]
+* [[change the harvest level of a Tinkers Construct tool?|Material overwrite]]
 * [[change the harvest level of a block?|Block overwrite]]
  
 
