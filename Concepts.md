@@ -10,7 +10,7 @@ Blocks and tools have a number, representing their respective _harvest level_. T
 
 ## Block.Material
 
-Each block has a material. While it has no influence on the tool class or the harvest level, it stores whether a tool is required or not.
+Certain blocks, such as clay and logs, can by default be harvested without tools, but they also define one tool class with which harvesting those blocks is faster. Let's call such a tool effective for harvesting the block. In the given case, these are shovels and axes, respectively. In order to achieve this behavior, the harvest tool and the harvest level of the blocks are set to the tool requirement for effective harvesting, in particular, the harvest level is not -1 to begin with. However, to represent that the block is still harvestable by hand, the block material is used. The material defines several attributes of the block. Amongst others, this class has a method called `isToolNotRequired()`, which returns a boolean value denoting whether you can or cannot harvest the block by hand.
 
 ## Tool.Material
 
