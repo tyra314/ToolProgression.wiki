@@ -70,6 +70,8 @@ You can change the hardness of a block by appending the `@` symbol followed by a
 S:"minecraft:obsidian:*"=pickaxe=3@3
 ```
 
+Look [[here|Concepts#tool-effectiveness-and-block-hardness]] for more details and some examples of block hardness values.
+
 **ATTENTION**: See Notes!
 
 ### Notes
