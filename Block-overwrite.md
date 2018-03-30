@@ -40,6 +40,8 @@ S:"minecraft:stone:0"=pickaxe=2
 S:"minecraft:diamond_ore:0"=pickaxe=0
 ```
 
+### Effective tools
+
 And you can also set that a tool is not required, but is an effective tool. This is done with prepending a question mark to the overwrite.
 
 ```
@@ -53,6 +55,8 @@ If a block should neither have a required tool nor an effective one, you can use
 # For example, cauldrons are such a block
 S:"minecraft:cauldron:0"=null=-1
 ```
+
+### Custom tool classes
 
 You could also add a new tool class for hoes and make blocks only breakable by a hoe.
 
