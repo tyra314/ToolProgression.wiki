@@ -8,6 +8,10 @@ Some blocks don't require the usage of a tool with the correct _tool class_, but
 
 Blocks and tools have a number, representing their respective _harvest level_. This level is always bound to a specific _tool class_. A block can have zero or one _tool classes_. In the case it doesn't have a tool class, the harvest level is -1. That means the block can be broken by hands. A tool can have several different _tool classes_ with independent harvest levels. For example, the well-known paxel is a _pickaxe_, an _axe_, and a _shovel_ in one tool.
 
+## Destroyability
+
+By default, ToolProgression enforces that not harvestable blocks are unbreakable. This behavior is a change from vanilla, but it prevents surprises for players, especially given that ToolProgression completely circumvent the vanilla harvest checks and therefore most plugins may show wrong harvestability results, such as WAILA Harvestability. Still being able to break blocks, which are not harvestable that's what I call destroyability.
+
 ## Block.Material
 
 Certain blocks, such as clay and logs, can by default be harvested without tools, but they also define one tool class with which harvesting those blocks is faster. Let's call such a tool effective for harvesting the block. In the given case, these are shovels and axes, respectively. In order to achieve this behavior, the harvest tool and the harvest level of the blocks are set to the tool requirement for effective harvesting, in particular, the harvest level is not -1 to begin with. However, to represent that the block is still harvestable by hand, the block material is used. The material defines several attributes of the block. Amongst others, this class has a method called `isToolNotRequired()`, which returns a boolean value denoting whether you can or cannot harvest the block by hand.
