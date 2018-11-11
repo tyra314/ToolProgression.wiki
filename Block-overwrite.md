@@ -20,6 +20,15 @@ S:"minecraft:wool:*"=FOO
 S:"minecraft:wool:9"=BAR
 ```
 
+### OreDict selector
+
+You can apply overwrites to all blocks in a specific OreDict using the extra `OreDict` section in the config file.
+Configuration is done similar to the `block` section.
+
+``` 
+S:"ore:wool"=FOO
+```
+
 ### Tool class and harvest level
 
 There are three default tool classes in Minecraft, these are `pickaxe`, `axe`, and `shovel`. However, you're not limited only use these classes. You can invent new classes as you like.
