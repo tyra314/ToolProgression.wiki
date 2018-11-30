@@ -10,7 +10,7 @@ Blocks and tools have a number, representing their respective _harvest level_. T
 
 ## Destroyability
 
-By default, ToolProgression allows that not harvestable blocks are breakable. However, there is a config option to prevent that players can destroy blocks. I recommend using this setting in a heavily alternated setup, such that players may not accidentally break blocks and by doing so destroying what they are breaking.
+By default, ToolProgression allows that not harvestable blocks are breakable. However, the config option `prevent_block_destruction` prevents that players can destroy blocks. I recommend using this setting in a heavily alternated setup, such that players may not accidentally break blocks and by doing so destroying what they are breaking.
 
 ## Block.Material
 
