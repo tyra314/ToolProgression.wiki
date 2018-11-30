@@ -2,15 +2,15 @@ This page describes a few basic concepts.
 
 ## Harvestability
 
-In order to determine if a player can break a block in Minecraft, the harvestability system is used.
+To determine if a player can break a block in Minecraft, this mod uses the harvestability system. 
 Each tool has one or more _tool classes_ and every block can require a tool class. For example, stone blocks require a `pickaxe`.
 Some blocks don't require the usage of a tool with the correct _tool class_, but using one allows faster breaking. For example, wood logs can be harvest without a tool, but a lot faster with axes. Such a tool is called _effective_ on the block. 
 
-Blocks and tools have a number, representing their respective _harvest level_. This level is always bound to a specific _tool class_. A block can have zero or one _tool classes_. In the case it doesn't have a tool class, the harvest level is -1. That means the block can be broken by hands. A tool can have several different _tool classes_ with independent harvest levels. For example, the well-known paxel is a _pickaxe_, an _axe_, and a _shovel_ in one tool.
+Blocks and tools have a number, representing their respective _harvest level_. This level is always bound to a specific _tool class_. A block can have zero or one _tool classes_. In the case it doesn't have a tool class, the harvest level is -1. That means players can break the block without a tool. A tool can have several different _tool classes_ with independent harvest levels. For example, the well-known paxel is a _pickaxe_, an _axe_, and a _shovel_ in one tool.
 
 ## Destroyability
 
-By default, ToolProgression enforces that not harvestable blocks are unbreakable. This behavior is a change from vanilla, but it prevents surprises for players, especially given that ToolProgression completely circumvent the vanilla harvest checks and therefore most plugins may show wrong harvestability results, such as WAILA Harvestability. Still being able to break blocks, which are not harvestable that's what I call destroyability.
+By default, ToolProgression allows that not harvestable blocks are breakable. However, there is a config option to prevent that players can destroy blocks. I recommend using this setting in a heavily alternated setup, such that players may not accidentally break blocks and by doing so destroying what they are breaking.
 
 ## Block.Material
 
