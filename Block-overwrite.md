@@ -49,6 +49,16 @@ S:"minecraft:stone:0"=pickaxe=2
 S:"minecraft:diamond_ore:0"=pickaxe=0
 ```
 
+### Destroyability
+If the `prevent_block_destruction` config option is set to `true`, a block you can't harvest can't be broken. But, you may still want to get rid of such a block without dropping anything. Prepending the overwrite with an exclamation mark, you can make a block destroyable.
+
+```
+# Make snow breakable by hand or any other tools than a shovel. However, when broken that way, it won't drop snowballs
+S:"minecraft:snow_layer:*"=!shovel=0
+```
+> Note: There is a config option to toggle the block destroyability for all blocks in the general.cfg config file
+
+
 ### Effective tools
 
 And you can also set that a tool is not required, but is an effective tool. This is done with prepending a question mark to the overwrite.
