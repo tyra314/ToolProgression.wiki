@@ -3,7 +3,7 @@ ToolProgression has a bunch of config files in the `config/tool_progression` fol
 # general.cfg
 
 The main config file for the mod, still not the one you're probably looking for.
-In this file are generic options and options for mod compatibility.
+In this file are generic options and options for mod compatibility. It also contains the option `prevent_block_destruction `, which can be used to enforce that not harvestable blocks aren't breakable and thus can't be destroyed without a proper tool.
 
 # mining_level_names.cfg
 
