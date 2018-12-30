@@ -6,7 +6,7 @@ Breaking a block means that a player uses the left mouse button until the looked
 
 ## Harvestability
 
-This mod uses the harvestability system to determine if a player can harvest a block. Each tool has one or more _tool classes_ and every block can require a tool class. For example, stone blocks need a `pickaxe`.
+This mod expands the vanilla harvestability system to determine if a player can harvest a block. Each tool has one or more _tool classes_ and every block can require a tool class. For example, stone blocks need a `pickaxe`.
 Some blocks don't require the usage of a tool with the correct _tool class_, but using one allows faster breaking. For example, wood logs can be harvest without a tool, but a lot faster with axes. Such a tool is called _effective_ on the block. 
 
 Blocks and tools have a number, representing their respective _harvest level_. This level is always bound to a specific _tool class_. A block can have zero or one _tool classes_. In the case it doesn't have a tool class, the harvest level is -1. That means players can break the block without a tool. A tool can have several different _tool classes_ with independent harvest levels. For example, the well-known paxel is a _pickaxe_, an _axe_, and a _shovel_ in one tool.
