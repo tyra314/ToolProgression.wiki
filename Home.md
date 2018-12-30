@@ -8,7 +8,7 @@ When you start using this mod, you may want to read something about the basics f
 
 # TL;DR
 
-> Nobody got time for this!!!!1111oneeleven
+> Nobody got time for this...
 
 How do I ...
 
